@@ -1,0 +1,87 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.layout__body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  margin-top: var(--header-height);
+}
+
+.layout__main {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: var(--bg-main);
+  /* 3D effect ke liye perspective zaroori hai
+     jitna kam number — utna zyada 3D effect */
+  perspective: 1200px;
+  perspective-origin: center center;
+}
+
+.layout__page {
+  padding: var(--spacing-lg);
+  min-height: 100%;
+  will-change: transform, opacity;
+  /* 3D space mein render karo
+     ye line MUST hai flip ke liye */
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.layout__body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  margin-top: var(--header-height);
+}
+
+.layout__main {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: var(--bg-main);
+  perspective: 1200px;
+  perspective-origin: center center;
+}
+
+.layout__page {
+  padding: var(--spacing-lg);
+  min-height: 100%;
+  will-change: transform, opacity;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .layout__page {
+    padding: var(--spacing-md);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .layout__page {
+    padding: var(--spacing-sm);
+  }
+}
+
+.layout__backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 499;
+  top: var(--header-height);
+}

@@ -1,0 +1,149 @@
+.reports-table-container{
+    width: 100%;
+
+    margin-top: 25px;
+
+    background: white;
+
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+
+    overflow-x: auto;
+}
+
+.reports-table-header{
+    padding: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+    flex-wrap: wrap;
+
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.reports-table-header h2{
+    font-size: 22px;
+    color: #111827;
+}
+
+.reports-table-header p{
+    margin-top: 6px;
+    color: gray;
+    font-size: 14px;
+}
+
+.reports-table-header button{
+    height: 42px;
+
+    padding: 0 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #006D77;
+    color: white;
+
+    cursor: pointer;
+}
+
+.reports-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.reports-table thead{
+    background: #f9fafb;
+}
+
+.reports-table th{
+    text-align: left;
+
+    padding: 18px;
+
+    color: #6b7280;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.reports-table td{
+    padding: 18px;
+
+    border-top: 1px solid #f3f4f6;
+
+    font-size: 14px;
+}
+
+.category-info{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.category-icon{
+    width: 42px;
+    height: 42px;
+
+    border-radius: 12px;
+
+    background: #ecfeff;
+    color: #006D77;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: 700;
+}
+
+.expired-count{
+    color: #dc2626;
+    font-weight: 600;
+}
+
+.saved-count{
+    color: #16a34a;
+    font-weight: 600;
+}
+
+.waste-badge{
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    background: #fee2e2;
+    color: #dc2626;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.performance-bar{
+    width: 140px;
+    height: 10px;
+
+    background: #f3f4f6;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.performance-fill{
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #16a34a,
+        #22c55e
+    );
+
+    border-radius: 20px;
+}
+
+.reports-table tbody tr:hover{
+    background: #fafafa;
+}

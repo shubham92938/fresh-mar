@@ -1,0 +1,39 @@
+.alerts-filters{
+    width: 100%;
+    margin-top: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.filter-btn{
+    height: 42px;
+    padding: 0 18px;
+
+    border: 1px solid #e5e7eb;
+    background: white;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    cursor: pointer;
+}
+
+.alerts-filters select{
+    height: 42px;
+    padding: 0 14px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    background: white;
+
+    outline: none;
+    cursor: pointer;
+}

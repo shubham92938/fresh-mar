@@ -1,0 +1,41 @@
+.products-page{
+    width: 100%;
+}
+
+.products-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.add-product-btn{
+    height: 42px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 10px;
+    background: #007710;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.products-header h1{
+    font-size: 28px;
+    color: #111827;
+}
+
+.products-header p{
+    color: gray;
+    margin-top: 5px;
+}
+
+#Products_items {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 700px;
+}

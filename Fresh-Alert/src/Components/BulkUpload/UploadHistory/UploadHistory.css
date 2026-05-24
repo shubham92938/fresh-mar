@@ -1,0 +1,97 @@
+.upload-history{
+    width: 100%;
+
+    background: white;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+
+    overflow: hidden;
+}
+
+.history-header{
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.history-header h2{
+    font-size: 20px;
+    color: #111827;
+}
+
+.history-header button{
+    border: none;
+
+    background: transparent;
+
+    color: #16a34a;
+
+    cursor: pointer;
+}
+
+.history-table{
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+.history-table thead{
+    background: #f9fafb;
+}
+
+.history-table th{
+    text-align: left;
+
+    padding: 16px;
+
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.history-table td{
+    padding: 16px;
+
+    border-top: 1px solid #f3f4f6;
+
+    font-size: 14px;
+}
+
+.status{
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status.completed{
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status.failed{
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.download-btn{
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    background: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}

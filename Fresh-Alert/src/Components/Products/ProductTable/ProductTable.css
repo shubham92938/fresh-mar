@@ -1,0 +1,95 @@
+.product-table-container{
+    width: 100%;
+    margin-top: 25px;
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+    overflow-x: auto;
+}
+
+.product-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.product-table thead{
+    background: #f9fafb;
+}
+
+.product-table th{
+    text-align: left;
+    padding: 16px;
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+}
+
+.product-table td{
+    padding: 16px;
+    border-top: 1px solid #f3f4f6;
+    font-size: 14px;
+}
+
+.product-info{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.product-emoji{
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.product-info h4{
+    font-size: 14px;
+    color: #111827;
+}
+
+.expiry-info{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.expiry-info span{
+    font-size: 12px;
+    color: gray;
+}
+
+.status{
+    padding: 6px 10px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status.Active{
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status.Expired{
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.status.Expiring{
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.action-btn{
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 8px;
+    background: #f3f4f6;
+    cursor: pointer;
+}

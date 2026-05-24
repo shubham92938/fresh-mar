@@ -1,0 +1,46 @@
+@import './categorypage.css';
+
+.frequent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.frequent__banner {
+  background: linear-gradient(135deg, #1a237e, #283593, #5c6bc0);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-2xl);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-lg);
+}
+
+.frequent__banner-content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xl);
+}
+
+.frequent__banner-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.frequent__banner-subtitle {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.82);
+}
+
+.frequent__banner-badge {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  padding: 10px 22px;
+  border-radius: var(--radius-full);
+  font-size: 0.9rem;
+  font-weight: 700;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.3);
+}

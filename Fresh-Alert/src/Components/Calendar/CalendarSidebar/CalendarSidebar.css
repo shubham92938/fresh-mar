@@ -1,0 +1,95 @@
+.calendar-sidebar{
+    width: 320px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.calendar-summary{
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+    padding: 20px;
+}
+
+.calendar-summary h2{
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.summary-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+}
+
+.summary-card{
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.summary-card h1{
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.summary-card.red{
+    background: #fef2f2;
+}
+
+.summary-card.orange{
+    background: #fff7ed;
+}
+
+.summary-card.yellow{
+    background: #fefce8;
+}
+
+.summary-card.blue{
+    background: #eff6ff;
+}
+
+.upcoming-box{
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+    padding: 20px;
+}
+
+.upcoming-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.upcoming-header button{
+    border: none;
+    background: transparent;
+    color: #16a34a;
+    cursor: pointer;
+}
+
+.upcoming-item{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.upcoming-item span{
+    font-size: 26px;
+}
+
+.upcoming-item h4{
+    font-size: 14px;
+}
+
+.upcoming-item p{
+    font-size: 12px;
+    color: gray;
+}

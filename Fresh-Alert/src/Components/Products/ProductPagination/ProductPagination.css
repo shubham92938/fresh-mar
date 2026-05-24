@@ -1,0 +1,40 @@
+.product-pagination{
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.pagination-btn{
+    height: 40px;
+    padding: 0 18px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.pagination-numbers{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.page{
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    cursor: pointer;
+}
+
+.page.active{
+    background: #006D77;
+    color: white;
+    border: none;
+}

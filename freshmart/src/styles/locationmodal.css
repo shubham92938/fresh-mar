@@ -1,0 +1,244 @@
+/* Backdrop */
+.locmodal__backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 2000;
+  backdrop-filter: blur(4px);
+}
+
+/* Modal */
+.locmodal {
+  position: fixed;
+  top: 80px;
+  left: 260px;
+  width: 380px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  z-index: 2001;
+  overflow: hidden;
+}
+
+/* Header */
+.locmodal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-lg);
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-main);
+}
+
+.locmodal__header-left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.locmodal__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.locmodal__close {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background: var(--bg-main);
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.locmodal__close:hover {
+  background: #fce4ec;
+  color: #e53935;
+  border-color: #e53935;
+}
+
+/* Search */
+.locmodal__search {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin: var(--spacing-md);
+  padding: 10px var(--spacing-md);
+  background: var(--bg-main);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.locmodal__search:focus-within {
+  border-color: var(--green-primary);
+}
+
+.locmodal__search-icon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.locmodal__search-input {
+  flex: 1;
+  font-size: 0.88rem;
+  color: var(--text-primary);
+  background: transparent;
+  outline: none;
+  border: none;
+}
+
+/* Current Location */
+.locmodal__current {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  width: calc(100% - 2 * var(--spacing-md));
+  margin: 0 var(--spacing-md) var(--spacing-md);
+  padding: var(--spacing-md);
+  background: var(--green-pale);
+  border: 1.5px solid var(--green-primary);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.locmodal__current:hover {
+  background: #d4edda;
+}
+
+.locmodal__current-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+}
+
+.locmodal__current-title {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--green-primary);
+}
+
+.locmodal__current-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Section */
+.locmodal__section {
+  padding: 0 var(--spacing-md) var(--spacing-md);
+}
+
+.locmodal__section-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Cities */
+.locmodal__cities {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.locmodal__city {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: 10px var(--spacing-md);
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-color);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.locmodal__city:hover {
+  border-color: var(--green-primary);
+  background: var(--green-pale);
+}
+
+.locmodal__city--selected {
+  border-color: var(--green-primary);
+  background: var(--green-pale);
+}
+
+.locmodal__city-emoji {
+  font-size: 1.4rem;
+}
+
+.locmodal__city-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.locmodal__city-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.locmodal__city-pin {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+
+
+/* Loading state mein button thoda alag dikhega */
+.locmodal__current--loading {
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+/* Error message */
+.locmodal__error {
+  margin: 0 var(--spacing-md) var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: #fce4ec;
+  color: #e53935;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 500;
+  border: 1px solid #ffcdd2;
+  overflow: hidden;
+}
+
+
+[data-theme="dark"] .locmodal {
+  background: #1e1e1e;
+  border: 1px solid #2a2a2a;
+}
+
+[data-theme="dark"] .locmodal__header {
+  background: #121212;
+  border-color: #2a2a2a;
+}
+
+[data-theme="dark"] .locmodal__search {
+  background: #121212;
+  border-color: #2a2a2a;
+}
+
+[data-theme="dark"] .locmodal__search-input {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .locmodal__city {
+  border-color: #2a2a2a;
+}
+
+[data-theme="dark"] .locmodal__city:hover {
+  background: #2a2a2a;
+}

@@ -1,0 +1,30 @@
+export const fruitsVegetablesData = [
+  { id: 101, name: 'Apple Red', quantity: '1 kg', price: 159, originalPrice: 199, emoji: '🍎', rating: 4.5, reviews: 234 },
+  { id: 102, name: 'Banana', quantity: '1 dozen', price: 45, originalPrice: 55, emoji: '🍌', rating: 4.2, reviews: 430 },
+  { id: 103, name: 'Tomato', quantity: '500 g', price: 30, originalPrice: 40, emoji: '🍅', rating: 4.1, reviews: 320 },
+  { id: 104, name: 'Spinach', quantity: '250 g', price: 25, originalPrice: 30, emoji: '🥬', rating: 4.3, reviews: 180 },
+  { id: 105, name: 'Mango', quantity: '1 kg', price: 120, originalPrice: 150, emoji: '🥭', rating: 4.8, reviews: 670 },
+  { id: 106, name: 'Grapes', quantity: '500 g', price: 80, originalPrice: 100, emoji: '🍇', rating: 4.4, reviews: 290 },
+  { id: 107, name: 'Carrot', quantity: '500 g', price: 35, originalPrice: 45, emoji: '🥕', rating: 4.0, reviews: 210 },
+  { id: 108, name: 'Broccoli', quantity: '500 g', price: 60, originalPrice: 75, emoji: '🥦', rating: 4.5, reviews: 150 },
+  { id: 109, name: 'Watermelon', quantity: '1 pc', price: 89, originalPrice: 110, emoji: '🍉', rating: 4.6, reviews: 540 },
+  { id: 110, name: 'Orange', quantity: '1 kg', price: 70, originalPrice: 90, emoji: '🍊', rating: 4.3, reviews: 380 },
+  { id: 111, name: 'Strawberry', quantity: '250 g', price: 99, originalPrice: 130, emoji: '🍓', rating: 4.7, reviews: 460 },
+  { id: 112, name: 'Pineapple', quantity: '1 pc', price: 65, originalPrice: 80, emoji: '🍍', rating: 4.2, reviews: 220 },
+  { id: 113, name: 'Cucumber', quantity: '500 g', price: 20, originalPrice: 28, emoji: '🥒', rating: 4.0, reviews: 190 },
+  { id: 114, name: 'Capsicum', quantity: '250 g', price: 40, originalPrice: 52, emoji: '🫑', rating: 4.1, reviews: 160 },
+  { id: 115, name: 'Onion', quantity: '1 kg', price: 35, originalPrice: 45, emoji: '🧅', rating: 4.4, reviews: 890 },
+  { id: 116, name: 'Garlic', quantity: '250 g', price: 45, originalPrice: 58, emoji: '🧄', rating: 4.6, reviews: 720 },
+  { id: 117, name: 'Lemon', quantity: '6 pcs', price: 30, originalPrice: 40, emoji: '🍋', rating: 4.3, reviews: 340 },
+  { id: 118, name: 'Kiwi', quantity: '4 pcs', price: 120, originalPrice: 150, emoji: '🥝', rating: 4.7, reviews: 280 },
+  { id: 119, name: 'Blueberry', quantity: '125 g', price: 149, originalPrice: 180, emoji: '🫐', rating: 4.8, reviews: 195 },
+  { id: 120, name: 'Potato', quantity: '1 kg', price: 28, originalPrice: 35, emoji: '🥔', rating: 4.2, reviews: 1200 },
+]
+
+export const fruitsVegetablesBannerData = {
+  title: 'Fresh Fruits & Vegetables',
+  subtitle: 'Straight from the farm to your doorstep',
+  emoji: '🥦',
+  gradient: 'linear-gradient(135deg, #1b5e20, #388e3c, #66bb6a)',
+  accentColor: '#66bb6a',
+}

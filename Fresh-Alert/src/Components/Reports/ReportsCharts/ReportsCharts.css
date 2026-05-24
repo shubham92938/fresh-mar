@@ -1,0 +1,47 @@
+.reports-charts-wrapper{
+    width: 100%;
+    margin-top: 25px;
+}
+
+.top-grid{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.bottom-grid{
+    margin-top: 20px;
+}
+
+.chart-card{
+    background: white;
+
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+
+    padding: 20px;
+}
+
+.card-header{
+    margin-bottom: 20px;
+}
+
+.card-header h3{
+    font-size: 20px;
+    color: #111827;
+}
+
+.line-card{
+    min-height: 420px;
+}
+
+.donut-card{
+    min-height: 420px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.waste-card{
+    min-height: 380px;
+}

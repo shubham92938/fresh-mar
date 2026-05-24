@@ -1,0 +1,35 @@
+.reports-page{
+    width: 100%;
+}
+
+.reports-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.reports-header h1{
+    font-size: 30px;
+    color: #111827;
+}
+
+.reports-header p{
+    margin-top: 6px;
+    color: gray;
+}
+
+.reports-header button{
+    height: 42px;
+    padding: 0 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #006D77;
+    color: white;
+
+    cursor: pointer;
+}

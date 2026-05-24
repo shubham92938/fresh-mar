@@ -1,0 +1,20 @@
+ .dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+ 
+ 
+
+.main-content {
+  padding-top: 20px;
+  flex: 1;
+}
+
+.cards-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}

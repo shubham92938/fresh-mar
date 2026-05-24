@@ -1,0 +1,135 @@
+/* ── Card wrapper ── */
+.Main-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 16px;
+    flex: 1;
+    min-width: 0;
+}
+
+ 
+#content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    padding: 0 4px;
+}
+
+#content h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+}
+
+#content a {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: #16a34a;
+}
+
+#content a:hover {
+    text-decoration: underline;
+}
+
+#span {
+    display: flex;
+    align-items: center;
+}
+
+/* ── Product list container ── */
+#mainProduct {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    border: 0.5px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* ── Single product row ── */
+.products {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-bottom: 0.5px solid #f3f4f6;
+    transition: background 0.15s;
+}
+
+.products:last-child {
+    border-bottom: none;
+}
+
+.products:hover {
+    background: #f9fafb;
+}
+
+/* ── Emoji box ── */
+.img-contain {
+    width: 40px;
+    height: 40px;
+    background: #f3f4f6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.img-contain h1 {
+    font-size: 20px;
+    line-height: 1;
+}
+
+/* ── Middle: name + expiry + units ── */
+#items {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#items h5 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #111827;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+}
+
+/* item.expiry — "Expires in X days" */
+#items h6:first-of-type {
+    font-size: 11px;
+    font-weight: 500;
+    color: #16a34a;
+    margin: 0;
+}
+
+/* item.unitsLeft — "X units left" */
+#items h6:last-of-type {
+    font-size: 11px;
+    font-weight: 400;
+    color: #9ca3af;
+    margin: 0;
+}
+
+/* ── Right: expiresIn badge ── */
+#expiresIn {
+    font-size: 12px;
+    font-weight: 600;
+    color: #ea580c;
+    background: #fff7ed;
+    padding: 3px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}

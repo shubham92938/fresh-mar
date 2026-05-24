@@ -1,0 +1,123 @@
+.recent-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 16px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* ── Header ── */
+.recent-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.recent-card__header h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.recent-card__header a {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: #16a34a;
+}
+
+.recent-card__header a:hover {
+    text-decoration: underline;
+}
+
+/* ── Table wrapper ── */
+.recent-card__table-wrapper {
+    overflow-x: auto;
+}
+
+/* ── Table ── */
+.recent-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.recent-table thead tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.recent-table th {
+    text-align: left;
+    padding: 10px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    white-space: nowrap;
+}
+
+.recent-table tbody tr {
+    border-bottom: 0.5px solid #f3f4f6;
+    transition: background 0.15s;
+}
+
+.recent-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.recent-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.recent-table td {
+    padding: 12px 12px;
+    color: #374151;
+    white-space: nowrap;
+}
+
+/* ── Product name cell with emoji ── */
+.product-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.product-emoji {
+    width: 32px;
+    height: 32px;
+    background: #f3f4f6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+/* ── Status badge ── */
+.status {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status--active {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.status--expiring {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.status--expired {
+    background: #fef2f2;
+    color: #dc2626;
+}

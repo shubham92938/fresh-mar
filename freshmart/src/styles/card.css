@@ -1,0 +1,188 @@
+.pcard {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+   transition: var(--transition);
+  cursor: pointer;
+  min-width: 160px;
+}
+
+/* Discount Badge */
+.pcard__discount {
+  position: absolute;
+  top: var(--spacing-sm);
+  left: var(--spacing-sm);
+  background: #e8f5e9;
+  color: var(--green-primary);
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+}
+
+/* Wishlist */
+.pcard__wishlist {
+  position: absolute;
+  top: var(--spacing-sm);
+  right: var(--spacing-sm);
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  background: var(--bg-main);
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+
+.pcard__wishlist:hover {
+  border-color: #e53935;
+  color: #e53935;
+}
+
+.pcard__wishlist--active {
+  border-color: #e53935;
+  color: #e53935;
+  background: #fce4ec;
+}
+
+/* Image */
+.pcard__image {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-main);
+  border-radius: var(--radius-sm);
+  margin-top: var(--spacing-xs);
+}
+
+.pcard__emoji {
+  font-size: 3.5rem;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+}
+
+/* Info */
+.pcard__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pcard__name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.pcard__quantity {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Rating */
+.pcard__rating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin: 2px 0;
+}
+
+.pcard__rating-score {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.pcard__rating-count {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* Price */
+.pcard__price-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin: 2px 0;
+}
+
+.pcard__price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.pcard__original {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+/* Add Button */
+.pcard__add-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  width: 100%;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  border: 1.5px solid var(--green-primary);
+  color: var(--green-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: var(--transition);
+  margin-top: var(--spacing-xs);
+}
+
+.pcard__add-btn:hover {
+  background: var(--green-primary);
+  color: var(--white);
+}
+
+/* Counter */
+.pcard__counter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--green-primary);
+  border-radius: var(--radius-sm);
+  padding: 4px;
+  margin-top: var(--spacing-xs);
+}
+
+.pcard__counter-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: rgba(255,255,255,0.2);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.pcard__counter-btn:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+.pcard__counter-num {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: white;
+  min-width: 24px;
+  text-align: center;
+}

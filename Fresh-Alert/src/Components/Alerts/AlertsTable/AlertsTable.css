@@ -1,0 +1,89 @@
+.alerts-table-container{
+    width: 100%;
+    margin-top: 20px;
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+    overflow-x: auto;
+}
+
+.alerts-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.alerts-table th{
+    text-align: left;
+    padding: 16px;
+    background: #f9fafb;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.alerts-table td{
+    padding: 16px;
+    border-top: 1px solid #f3f4f6;
+    font-size: 14px;
+}
+
+.alert-product{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.emoji{
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.alert-product h4{
+    font-size: 14px;
+}
+
+.alert-product p{
+    font-size: 12px;
+    color: gray;
+}
+
+.status{
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status.Expired{
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.table-actions{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.view-btn{
+    height: 36px;
+    border: 1px solid #d1d5db;
+    background: white;
+    border-radius: 8px;
+    padding: 0 14px;
+    cursor: pointer;
+}
+
+.more-btn{
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 8px;
+    background: #f3f4f6;
+    cursor: pointer;
+}

@@ -1,0 +1,202 @@
+.sidebar {
+  width: var(--sidebar-width);
+  height: 100%;
+  background-color: var(--white);
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.sidebar__nav {
+  flex: 1;
+  padding: var(--spacing-md) 0;
+}
+
+.sidebar__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar__link {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: 10px var(--spacing-md);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: var(--transition);
+  border-left: 3px solid transparent;
+}
+
+.sidebar__link:hover {
+  background-color: var(--green-pale);
+  color: var(--green-primary);
+  transform: translate(5px);
+}
+
+.sidebar__link--active {
+  background-color: var(--green-pale);
+  color: var(--green-primary);
+  border-left-color: var(--green-primary);
+  font-weight: 600;
+  transform: translate(5px);
+}
+
+.sidebar__link-icon {
+  flex-shrink: 0;
+}
+ 
+
+.sidebar__divider {
+  height: 1px;
+  background-color: var(--border-color);
+  margin: var(--spacing-sm) var(--spacing-md);
+}
+
+/* Promo Banner */
+.sidebar__promo {
+  margin: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: linear-gradient(135deg, var(--green-pale), #d4edda);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--green-light);
+  text-align: center;
+}
+
+.sidebar__promo-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--green-primary);
+}
+
+.sidebar__promo-sub {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin: 2px 0 var(--spacing-sm);
+}
+
+.sidebar__promo-code {
+  background-color: var(--white);
+  border: 1.5px dashed var(--green-primary);
+  border-radius: var(--radius-sm);
+  padding: 6px var(--spacing-sm);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--green-primary);
+  letter-spacing: 1px;
+}
+
+
+
+.sidebar {
+  width: var(--sidebar-width);
+  height: 100%;
+  background-color: var(--white);
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  flex-shrink: 0;
+  transition: transform 0.3s ease, width 0.3s ease;
+  z-index: 500;
+}
+
+.sidebar__nav {
+  flex: 1;
+  padding: var(--spacing-md) 0;
+}
+
+.sidebar__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar__link {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: 10px var(--spacing-md);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: var(--transition);
+  border-left: 3px solid transparent;
+}
+
+.sidebar__link:hover {
+  background-color: var(--green-pale);
+  color: var(--green-primary);
+}
+
+.sidebar__link--active {
+  background-color: var(--green-pale);
+  color: var(--green-primary);
+  border-left-color: var(--green-primary);
+  font-weight: 600;
+}
+
+.sidebar__link-icon {
+  flex-shrink: 0;
+}
+
+.sidebar__divider {
+  height: 1px;
+  background-color: var(--border-color);
+  margin: var(--spacing-sm) var(--spacing-md);
+}
+
+.sidebar__promo {
+  margin: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: linear-gradient(135deg, var(--green-pale), #d4edda);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--green-light);
+  text-align: center;
+}
+
+.sidebar__promo-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--green-primary);
+}
+
+.sidebar__promo-sub {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin: 2px 0 var(--spacing-sm);
+}
+
+.sidebar__promo-code {
+  background-color: var(--white);
+  border: 1.5px dashed var(--green-primary);
+  border-radius: var(--radius-sm);
+  padding: 6px var(--spacing-sm);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--green-primary);
+  letter-spacing: 1px;
+}
+
+/* Mobile — Sidebar drawer ban jaata hai */
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: var(--header-height);
+    height: calc(100vh - var(--header-height));
+    width: 260px;
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .sidebar--open {
+    transform: translateX(0);
+  }
+
+  .sidebar__promo {
+    display: block;
+  }
+}

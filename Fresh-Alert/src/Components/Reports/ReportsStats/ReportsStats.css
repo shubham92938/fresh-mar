@@ -1,0 +1,28 @@
+.reports-stats{
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.reports-card{
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+
+    padding: 22px;
+}
+
+.reports-card h4{
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.reports-card h1{
+    font-size: 34px;
+    color: #111827;
+}

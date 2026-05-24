@@ -1,0 +1,122 @@
+.upload-area-wrapper{
+    width: 100%;
+
+    margin-top: 20px;
+
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+
+    gap: 20px;
+}
+
+.upload-box{
+    background: white;
+
+    border: 2px dashed #22c55e;
+    border-radius: 16px;
+
+    min-height: 360px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+.upload-icon{
+    width: 90px;
+    height: 90px;
+
+    border-radius: 50%;
+
+    background: #f0fdf4;
+    color: #16a34a;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.upload-box h2{
+    margin-top: 22px;
+
+    font-size: 28px;
+    color: #111827;
+}
+
+.upload-box p{
+    margin-top: 10px;
+
+    color: #6b7280;
+}
+
+.upload-box button{
+    margin-top: 20px;
+
+    height: 46px;
+
+    padding: 0 22px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #16a34a;
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.upload-box span{
+    margin-top: 20px;
+
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.upload-box small{
+    margin-top: 8px;
+
+    color: #9ca3af;
+}
+
+.requirements-box{
+    background: #f0fdf4;
+
+    border: 1px solid #bbf7d0;
+    border-radius: 16px;
+
+    padding: 24px;
+}
+
+.requirements-box h3{
+    font-size: 20px;
+    color: #166534;
+}
+
+.requirements-list{
+    margin-top: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.requirement-item{
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    color: #166534;
+}
+
+.requirement-item p{
+    font-size: 14px;
+    line-height: 1.5;
+}
